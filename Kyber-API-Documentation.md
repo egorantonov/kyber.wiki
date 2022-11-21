@@ -205,16 +205,16 @@ Example:
 ``` JSON
         {
             "id": "549a2b26e5cae6016206f9962fb8d294",
-            "name": "HEROES VS VILLAINS",
+            "name": "1v1 Duels",
+            "description": "Classic 1v1 saber duels",
             "map": "S9_3/Crait/Crait_02",
             "mode": "HeroesVersusVillains",
             "mods": [
                 "IOI - Instant Online Improvements V4 (4.0)",
                 "IOI Addon - Heroes Unrestricted (1.0)",
-                "IOI Addon - Full Hero Health On Kill (1.0)",
-                "IOI Addon - HvsV Target 150 (1.0)",
                 "IOI Addon - No Boundaries (1.0)",
-                "Unlocked Purple Star Cards for Private Matches (WIP) (1.0)"
+                "IOI Addon - Full Hero Health On Kill (1.0)",
+                "PM/IA Purple Star Cards and Everything Unlocked (1.8)"
             ],
             "users": 3,
             "host": "abcxQKWxDRc2H",
@@ -225,8 +225,9 @@ Example:
             "requiresPassword": false,
             "region": "BETA",
             "proxy": {
-                "flag": "https://assets.ipstack.com/flags/gb.svg",
-                "name": "London"
+                "flag": "https://kyber.gg/static/images/flags/us.svg",
+                "ip": "162.243.175.62",
+                "name": "New York - US"
             }
         }
 ```
